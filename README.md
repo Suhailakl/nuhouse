@@ -7,7 +7,7 @@ Open the site (or `index.html`) in a browser to explore it. `index.html` is a sm
 
 - **Exterior / Cutaway / First floor / Ground floor**: preset views
 - **Walk inside**: W A S D or arrow keys to move, drag to look, Shift to run
-- **Watch film**: a one-minute walkthrough of the exterior and the rooms (`walkthrough.mp4`, no sound)
+- **Watch film**: a full 360° look around the outside, then every room, toilet, balcony and terrace (`walkthrough-full.mp4`, no sound)
 - **Layers**: show or hide the roof, floors, furniture, labels and plot, and move the sun
 
 All sizes are in metres. This is a visual design model, not a set of construction drawings. Walls, sizes, doors and windows follow the plans; furniture, colours, trees and the surrounding land are illustrative.
