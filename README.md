@@ -7,7 +7,6 @@ Open the site (or `index.html`) in a browser to explore it. `index.html` is a sm
 
 
 - **Exterior / Cutaway / First floor / Ground floor**: preset views
-- **Gate**: the entrance from the road, with a button to open and close the sliding gate
 - **Walk inside**: W A S D or arrow keys to move, drag to look, Shift to run
 - **Layers**: show or hide the roof, floors, furniture, labels and plot, and move the sun
 
