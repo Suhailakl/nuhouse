@@ -1,6 +1,6 @@
 # nuhouse
 
-Interactive 3D model of a two-storey house, built from its ground-floor, first-floor and site plans.
+Interactive 3D model of a two-storey house, built from its ground-floor, first-floor and site plans (revision of 23.12.2026).
 
 Open the site (or `index.html`) in a browser to explore it. `index.html` is a small loader that always fetches the newest `app.html`, using `version.json` to skip any cached copy, so each update shows up as soon as GitHub Pages finishes deploying.
 
